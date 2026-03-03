@@ -1,0 +1,10 @@
+resolution: 픽셀 크기
+scan_buffer_size: 스캔 매칭을 위해 저장되는 스캔 데이터의 개수를 제한
+minimum_time_interval: 스캔 데이터를 지도에 통합할 시간 주기
+transform_publish_period: map에서 odom으로의 위치 변환을 얼마나 자주 TF 트리로 보낼지 결정
+minimum_travel_distance:  센서 데이터를 처리하여 지도를 업데이트하기 위해 로봇이 이동해야 하는 물리적 거리
+minimum_travel_heading: 로봇이 지도를 업데이트하기 위해 회전해야 하는 최소 각도
+max_laser_range: 라이다 센서 데이터 중 매핑에 사용할 최대 거리를 제한
+scan_buffer_maximum_scan_distance: 로봇 주변 몇 미터 내의 스캔 데이터만 지도에 반영할 것인가를 결정
+loop_search_maximum_distance: 로봇이 이전에 방문했던 장소를 다시 방문했는지 확인하기 위해 현재 위치를 기준으로 탐색하는 반경
+correlation_search_space_dimension: 현재 스캔 데이터가 이전 지도(또는 스캔)와 얼마나 일치하는지 찾기 위해 탐색하는 영역의 크기
